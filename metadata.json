@@ -1,0 +1,6 @@
+{
+  "name": "موسوعة ويندوز 10",
+  "description": "موسوعة عربية تفاعلية بتصميم دفتر ملاحظات لتعلّم احتراف ويندوز 10، اختصارات لوحة المفاتيح ثلاثية الأبعاد، إدارة المهام، وأوامر CMD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

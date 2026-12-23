@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">موسوعة ويندوز 10</string>
+    <string name="book_full_title">موسوعة احتراف ويندوز 10</string>
+    <string name="book_subtitle">الدليل التفاعلي الشامل لإتقان النظام والاختصارات</string>
+    <string name="search_placeholder">ابحث عن معلومة، اختصار، أو أمر...</string>
+    <string name="search_clear">مسح البحث</string>
+    <string name="btn_prev_page">السابقة</string>
+    <string name="btn_next_page">التالية</string>
+    <string name="action_dark_mode">الوضع الليلي</string>
+    <string name="action_light_mode">وضع الورق</string>
+    <string name="action_bookmark_add">حفظ في المفضلة</string>
+    <string name="action_bookmark_remove">إزالة من المفضلة</string>
+    <string name="action_favorites">المفضلة</string>
+    <string name="action_toc">الفهرس</string>
+    <string name="action_copy_cmd">نسخ الأمر</string>
+    <string name="msg_copied">تم نسخ الأمر بنجاح</string>
+    <string name="msg_added_favorite">تمت إضافة الصفحة إلى المفضلة</string>
+    <string name="msg_removed_favorite">تمت إزالة الصفحة من المفضلة</string>
+    <string name="empty_search_title">لم نجد نتائج مطابقة</string>
+    <string name="empty_search_desc">جرّب البحث بكلمة أخرى مثل: Win أو CMD أو مهام</string>
+    <string name="empty_favorites_title">قائمة المفضلة فارغة</string>
+    <string name="empty_favorites_desc">اضغط على أيقونة النجمة أعلى أي صفحة لحفظها هنا والعودة إليها سريعاً.</string>
+    <string name="cd_cover_illustration">غلاف موسوعة احتراف ويندوز 10</string>
+    <string name="cd_toggle_theme">تبديل الوضع الليلي</string>
+    <string name="cd_toggle_bookmark">إضافة أو إزالة من المفضلة</string>
+    <string name="cd_show_favorites">عرض الصفحات المفضلة</string>
+    <string name="cd_show_toc">فتح الفهرس</string>
+</resources>
